@@ -64,6 +64,7 @@ export default function Hero() {
             fill
             className="object-cover"
             priority={i === 0}
+            sizes="100vw"
           />
           <div className="absolute inset-0 bg-linear-to-r from-slate-900/45 via-slate-900/20 to-transparent" />
         </div>
@@ -122,16 +123,18 @@ export default function Hero() {
       </button>
 
       {/* Dot indicators */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 flex gap-2 items-center">
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 flex gap-1 items-center">
         {slides.map((_, i) => (
           <button
             key={i}
             onClick={() => setCurrent(i)}
-            className={`rounded-full transition-all duration-300 ${
-              i === current ? "w-8 h-2.5 bg-white" : "w-2.5 h-2.5 bg-white/50 hover:bg-white/75"
-            }`}
+            className="w-11 h-11 flex items-center justify-center"
             aria-label={`Slide ${i + 1}`}
-          />
+          >
+            <span className={`rounded-full transition-all duration-300 ${
+              i === current ? "w-8 h-2.5 bg-white" : "w-2.5 h-2.5 bg-white/50 hover:bg-white/75"
+            }`} />
+          </button>
         ))}
       </div>
     </section>

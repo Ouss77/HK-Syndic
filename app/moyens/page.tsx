@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import CompactCTA from "../components/CompactCTA";
 
@@ -112,7 +113,7 @@ export default function Moyens() {
 
       {/* Hero */}
       <div className="relative overflow-hidden flex items-center text-white">
-        <img src="/cfc.png" alt="" aria-hidden="true" className="absolute inset-0 w-full h-full object-cover object-center" />
+        <Image src="/cfc.png" alt="" aria-hidden={true} fill priority sizes="100vw" className="object-cover object-center" />
         <div className="absolute inset-0 bg-linear-to-br from-slate-900/65 via-slate-800/52 to-blue-900/45" />
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 w-full">
           <div className="flex items-center gap-2 text-blue-200 text-xs mb-3 hero-fade-1">
@@ -207,12 +208,13 @@ export default function Moyens() {
             <div className="relative">
               <div className="absolute -top-5 -left-5 w-full h-full rounded-2xl border-2 border-blue-100" />
               <div className="absolute -bottom-5 -right-5 w-24 h-24 rounded-2xl bg-blue-50" />
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-                <img
-                  src="moyens.png"
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl h-105">
+                <Image
+                  src="/moyens.png"
                   alt="Équipe HK SYNDIC en action"
-                  className="w-full h-[420px] object-cover"
-                  loading="lazy"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-slate-900/20 to-transparent" />
               </div>

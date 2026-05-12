@@ -33,46 +33,49 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit} className="space-y-5">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
-          <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
+          <label htmlFor="cf-name" className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
             Nom complet <span className="text-blue-500">*</span>
           </label>
           <input
+            id="cf-name"
             required
             type="text"
             placeholder="Votre nom"
-            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition"
+            className="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition"
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
+          <label htmlFor="cf-tel" className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
             Téléphone <span className="text-blue-500">*</span>
           </label>
           <input
+            id="cf-tel"
             required
             type="tel"
             placeholder="06 XX XX XX XX"
-            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition"
+            className="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition"
           />
         </div>
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
+        <label htmlFor="cf-email" className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
           Email <span className="text-blue-500">*</span>
         </label>
         <input
+          id="cf-email"
           required
           type="email"
           placeholder="votre@email.com"
-          className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition"
+          className="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition"
         />
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
+        <label htmlFor="cf-objet" className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
           Objet
         </label>
-        <select className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition bg-white">
+        <select id="cf-objet" className="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition bg-white">
           <option value="">Sélectionnez un objet</option>
           <option>Demande de devis</option>
           <option>Informations sur les services</option>
@@ -82,13 +85,14 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
+        <label htmlFor="cf-message" className="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">
           Message
         </label>
         <textarea
+          id="cf-message"
           rows={5}
           placeholder="Décrivez votre besoin ou votre question..."
-          className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition resize-none"
+          className="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100 transition resize-none"
         />
       </div>
 

@@ -157,6 +157,7 @@ export default function Home() {
                     fill
                     className="object-cover"
                     priority
+                    sizes="(max-width: 1024px) 100vw, 50vw"
                   />
                   <div className="absolute inset-0 bg-linear-to-t from-slate-900/20 to-transparent" />
                 </div>
@@ -291,6 +292,7 @@ export default function Home() {
                     alt={`Copropriété ${r.name} gérée par HK SYNDIC`}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    sizes="(max-width: 640px) 100vw, 33vw"
                   />
                   <div className="absolute inset-0 bg-linear-to-t from-slate-900/70 to-transparent" />
                   <div className="absolute bottom-0 left-0 p-5">

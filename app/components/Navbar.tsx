@@ -27,7 +27,7 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="px-3.5 py-2 text-sm font-medium text-gray-600 rounded-md hover:text-slate-900 hover:bg-slate-50 transition"
+              className="px-3.5 py-2 text-sm font-medium text-slate-700 rounded-md hover:text-slate-900 hover:bg-slate-50 transition"
             >
               {link.label}
             </Link>
@@ -39,6 +39,7 @@ export default function Navbar() {
           onClick={() => setOpen(!open)}
           className="md:hidden p-2 rounded-md hover:bg-gray-100 transition"
           aria-label="Menu"
+          aria-expanded={open}
         >
           <svg className="w-6 h-6 text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             {open ? (
