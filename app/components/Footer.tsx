@@ -25,16 +25,6 @@ export default function Footer() {
               <p className="text-sm text-slate-500 leading-relaxed">
                 Gestion moderne, rigoureuse et transparente de votre copropriété. Nous valorisons votre patrimoine avec sérieux et proximité.
               </p>
-              <div className="flex gap-2 pt-1">
-                {[
-                  { d: "M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z", label: "Facebook" },
-                  { d: "M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z M4 6a2 2 0 100-4 2 2 0 000 4z", label: "LinkedIn" },
-                ].map(({ d, label }) => (
-                  <a key={label} href="#" aria-label={label} className="w-11 h-11 rounded-lg border border-gray-300 bg-white hover:border-blue-400 hover:text-blue-600 flex items-center justify-center text-slate-500 transition">
-                    <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>
-                  </a>
-                ))}
-              </div>
             </div>
 
             {/* Navigation */}
@@ -85,7 +75,17 @@ export default function Footer() {
         <div className="border-t border-gray-200 bg-white">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
             <span>© {new Date().getFullYear()} HK SYNDIC · Tous droits réservés</span>
-            <span>Gestion de copropriété professionnelle à Casablanca</span>
+            <span>
+              Conçu par{" "}
+              <a
+                href="https://www.oussamasassour.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-slate-400 hover:text-blue-500 transition-colors underline underline-offset-2 decoration-dotted"
+              >
+                Oussama Sassour
+              </a>
+            </span>
           </div>
         </div>
       </div>
