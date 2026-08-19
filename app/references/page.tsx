@@ -35,6 +35,7 @@ const refs = [
   { name: "Hay Moulay Rachid",  lots: 31,  city: "Casablanca", img: "/references/moulayrchid.webp" },
   { name: "Route d'El Jadida",  lots: 50,  city: "Casablanca", img: "/references/routejdida.jpg" },
   { name: "Mohammedia",         lots: 192, city: "Mohammedia", img: "/references/mohamadia.webp" },
+  { name: "Bouznika",          lots: 170, city: "Bouznika", img: "/references/bouzenika.jpg" },
 ];
 
 const totalLots = refs.reduce((acc, r) => acc + r.lots, 0);
