@@ -6,7 +6,7 @@ import CompactCTA from "../components/CompactCTA";
 export const metadata: Metadata = {
   title: "Nos Moyens – Équipe & Outils de gestion",
   description:
-    "HK SYNDIC mobilise une équipe de 10 collaborateurs et des outils digitaux modernes (SAGE, espace en ligne, reporting mensuel) pour une gestion de copropriété performante à Casablanca.",
+    "HK SYNDIC mobilise une équipe de 30 collaborateurs et des outils digitaux modernes (SAGE, espace en ligne, reporting mensuel) pour une gestion de copropriété performante à Casablanca.",
   keywords: [
     "syndic Casablanca",
     "équipe syndic Maroc",
@@ -136,12 +136,12 @@ export default function Moyens() {
               <span className="text-xs font-bold text-blue-600 tracking-widest uppercase">L&apos;équipe</span>
               <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">Notre équipe</h2>
               <p className="mt-2 text-slate-500 max-w-md">
-                10 collaborateurs engagés pour la qualité de votre gestion
+                30 collaborateurs engagés pour la qualité de votre gestion
               </p>
             </div>
             {/* Inline total stat */}
             <div className="flex items-center gap-3 bg-slate-50 border border-gray-100 rounded-2xl px-6 py-4 shrink-0">
-              <span className="text-5xl font-black text-slate-800">10</span>
+              <span className="text-5xl font-black text-slate-800">30</span>
               <div className="text-sm text-slate-500 leading-tight">
                 collaborateurs<br />au total
               </div>

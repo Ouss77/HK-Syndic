@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "Comment contacter HK SYNDIC pour un devis ?",
-    a: "Vous pouvez contacter HK SYNDIC par téléphone au 06 19 46 00 32, par email à contact@hksyndic.ma, ou via le formulaire de contact sur notre site. Nous proposons un diagnostic gratuit et un devis personnalisé.",
+    a: "Vous pouvez contacter HK SYNDIC par téléphone au 06 19 46 00 32, par email à syndic1998@gmail.com, ou via le formulaire de contact sur notre site. Nous proposons un diagnostic gratuit et un devis personnalisé.",
   },
 ];
 
@@ -99,7 +99,7 @@ const jsonLd = {
       description: "Syndic professionnel agréé à Casablanca, spécialisé dans la gestion administrative, financière et technique de copropriétés.",
       url: "https://hksyndic.ma",
       telephone: "+212619460032",
-      email: "contact@hksyndic.ma",
+      email: "syndic1998@gmail.com",
       address: {
         "@type": "PostalAddress",
         streetAddress: "LOT FLORIDA CENTER PARK 1",
@@ -372,11 +372,11 @@ export default function Home() {
                       </svg>
                       06 19 46 00 32
                     </a>
-                    <a href="mailto:contact@hksyndic.ma" className="flex items-center gap-3 bg-white/10 hover:bg-white/20 rounded-xl px-4 py-3 transition text-sm font-medium">
+                    <a href="mailto:syndic1998@gmail.com" className="flex items-center gap-3 bg-white/10 hover:bg-white/20 rounded-xl px-4 py-3 transition text-sm font-medium">
                       <svg className="w-4 h-4 text-blue-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                       </svg>
-                      contact@hksyndic.ma
+                      syndic1998@gmail.com
                     </a>
                   </div>
 

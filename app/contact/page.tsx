@@ -46,7 +46,7 @@ const infos = [
   },
   {
     title: "Email",
-    lines: ["contact@hksyndic.ma"],
+    lines: ["syndic1998@gmail.com"],
     icon: (
       <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -103,9 +103,19 @@ export default function Contact() {
                   </div>
                   <div>
                     <div className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1">{info.title}</div>
-                    {info.lines.map((line) => (
-                      <div key={line} className="text-sm text-slate-700 font-medium">{line}</div>
-                    ))}
+                    {info.lines.map((line) =>
+                      info.title === "Email" ? (
+                        <a
+                          key={line}
+                          href={`mailto:${line}`}
+                          className="text-sm text-slate-700 font-medium hover:text-blue-600 transition-colors"
+                        >
+                          {line}
+                        </a>
+                      ) : (
+                        <div key={line} className="text-sm text-slate-700 font-medium">{line}</div>
+                      )
+                    )}
                   </div>
                 </div>
               ))}
